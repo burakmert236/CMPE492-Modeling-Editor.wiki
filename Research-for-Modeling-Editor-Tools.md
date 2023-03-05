@@ -49,7 +49,23 @@
 - Proprietary software: GoJS is proprietary software, which means that it may not be as accessible or customizable as some open-source alternatives.
 - Limited support for certain diagram types: While GoJS provides extensive support for flowcharts, organizational charts, and other types of diagrams, it may not be as well-suited for more specialized diagram types.
 
+##piStar
+
+### Advantages:
+
+- PiStar is an open-source tool, which means that you can modify and customize it to fit your specific needs.
+- PiStar is well-documented, with plenty of resources and tutorials available online to help you get started and troubleshoot any issues that arise.
+- PiStar is designed for participatory design, which means that it allows for collaboration and input from stakeholders, which can help improve the quality of your goal models.
+- PiStar supports goal modeling notations such as i* and KAOS, which are widely used in the field of requirements engineering.
+
+### Disadvantages:
+
+- PiStar may require additional customization to fit your specific requirements, which can be time-consuming and require technical expertise.
+- PiStar may have a learning curve, particularly if you are not familiar with UML diagrams or goal modeling notations.
+- PiStar may not have all the features you need for your specific use case, which may require additional development or integration with other tools.
+- Although piStar is an open-source tool, it uses a non-free library namely JointJS. 
+
 
 ## Conclusion
 
-As the free licenses of GoJS and mxGraph are only available for non-commercial purposes, we may not be able to issue a license after completing the project if we use one of these tools. Therefore, GoJS and mxGraph may not be a suitable tool for this project. 
+As the free licenses of GoJS and mxGraph are only available for non-commercial purposes, we may not be able to issue a license after completing the project if we use one of these tools. Therefore, GoJS and mxGraph may not be a suitable tool for this project. Since piStar uses a non-free library, it may be extra burden to replace this library inside piStar.
