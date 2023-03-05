@@ -1,4 +1,5 @@
 ### 🏠 [Homepage](https://github.com/burakmert236/CMPE492-Modeling-Editor/wiki/)
+### 📝 [Requirements](https://github.com/burakmert236/CMPE492-Modeling-Editor/wiki/Requirements)
 
 <details>
 <summary> Meeting Notes </summary>
