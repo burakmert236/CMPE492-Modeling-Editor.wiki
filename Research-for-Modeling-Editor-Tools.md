@@ -49,7 +49,7 @@
 - Proprietary software: GoJS is proprietary software, which means that it may not be as accessible or customizable as some open-source alternatives.
 - Limited support for certain diagram types: While GoJS provides extensive support for flowcharts, organizational charts, and other types of diagrams, it may not be as well-suited for more specialized diagram types.
 
-##piStar
+## piStar
 
 ### Advantages:
 
