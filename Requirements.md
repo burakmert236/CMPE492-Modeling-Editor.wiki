@@ -21,7 +21,7 @@ _Please keep alphabetical order while editing._
 
     * ### 1.1.2.2 Export
 
-        * **1.1.2.2.1** Users shall be able to export diagrams to JSON format.
+        * **1.1.2.2.1** Users shall be able to export diagrams to JSON, sag and png format.
 
 
 ## 1.2 System Requirements
