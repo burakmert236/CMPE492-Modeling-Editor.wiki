@@ -42,7 +42,7 @@ _Please keep alphabetical order while editing._
 
 ## 2.1 Availability & Accessibility
 
-* **2.1.1** The system shall work across different platforms and devices, including different versions of desktop and mobile browsers.
+* **2.1.1** The system shall work across different platforms and devices, including different versions of desktop browsers.
 * **2.1.2** The system language shall be English.  
 * **2.1.3** The system shall support [UTF-8](https://en.wikipedia.org/wiki/UTF-8) character encoding.  
 
