@@ -27,6 +27,9 @@ _Please keep alphabetical order while editing._
     * ### 1.1.2.3 Canvas
 
         * **1.1.2.2.1** Users should be able to drag and drop goal nodes and links onto the canvas and relocate them as needed.
+        * **1.1.2.2.2** Users should be able to collapse or expand individual nodes or groups of nodes in the diagram to simplify and focus their view.
+        * **1.1.2.2.3** Users should be able to expand a collapsed node or group by clicking on its icon or symbol to reveal its contents.
+        * **1.1.2.2.4** Users should be able to toggle the state of a collapsed node or group, such as by double-clicking on its icon or symbol or using a keyboard shortcut.
 
     * ### 1.1.2.4 Export
 
@@ -77,6 +80,9 @@ _Please keep alphabetical order while editing._
      * **1.2.2.3.4** The canvas should support multiple selection of nodes and links and allow users to move or delete them in batches.
      * **1.2.2.3.5** The canvas should provide a mechanism for selecting and highlighting a path in the model.
      * **1.2.2.3.6** For "positive cost", "negative cost", "value", and "risk" links, the attribute value should be displayed as a number in the middle of the arrow that represents the link.
+     * **1.2.2.3.7** Collapsed nodes or groups should be represented by a compact icon or symbol that indicates their type and status, such as a plus sign or a triangle.
+     * **1.2.2.3.8** Collapsed nodes or groups should retain their original position and connections in the diagram, and their icons or symbols should be positioned appropriately.
+     * **1.2.2.3.9** Collapsed nodes or groups should be visually distinct from other nodes and links in the diagram, such as by using a different color or style.
 
 * ### 1.2.2.4 Export
 
