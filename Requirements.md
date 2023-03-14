@@ -36,7 +36,7 @@ _Please keep alphabetical order while editing._
         * **1.1.2.4.1** Users shall be able to export diagrams to JSON, .svg and .png format.
         * **1.1.2.4.2** The editor should provide users with a mechanism for opening a file dialog and selecting a file location for saving or loading.
 
-    * ### 1.1.2.5 Optimization
+    * ### 1.1.2.5 Path Optimization
 
         * **1.1.2.5.1** Users should be able to optimize their goal models by clicking a button or menu option.
 
@@ -88,11 +88,11 @@ _Please keep alphabetical order while editing._
 
      * **1.2.2.4.1** The editor should provide users with a mechanism for opening a file dialog and selecting a file location for saving or loading.
 
-* ### 1.2.2.5 Optimization
+* ### 1.2.2.5 Path Optimization 
 
      * **1.2.2.5.1** The editor should use an external optimization tool, which is OptiMathSat, to perform the optimization.
      * **1.2.2.5.2** The editor should highlight the optimal path or paths in the goal model.
-     * **1.2.2.5.3** The editor should provide users with a clear and concise explanation of the optimization process and results.
+     * **1.2.2.5.3** The editor should provide users with a clear and concise explanation of the optimization process.
      * **1.2.2.5.4** The editor should allow users to customize the optimization criteria and constraints.
 
 # 2. Non-Functional Requirements
