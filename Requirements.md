@@ -14,10 +14,12 @@ _Please keep alphabetical order while editing._
 
     * ### 1.1.2.1 Modeling Editor
 
-        * **1.1.2.1.1** Users shall be able to create new goal nodes and links from the "Add" dropdown menu in the navbar.
-        * **1.1.2.1.2** Users shall be able to use linking methods for connecting nodes, such as directed and undirected links, with the ability to define link attributes such as type and direction.
+        * **1.1.2.1.1** Users shall be able to create new goal nodes and links from toolbar at the left side of the screen.
+        * **1.1.2.1.2** Users shall be able to use linking methods for connecting nodes, with the ability to define link attributes such as type and direction.
         * **1.1.2.1.3** Users shall be able to use advanced layout options for positioning and arranging nodes and links, such as hierarchical and directional layouts.
-        * **1.1.2.1.4** Users shall be able to use interactive editing features such as drag-and-drop, copy-and-paste, and undo/redo.
+        * **1.1.2.1.4** Users shall be able to use interactive editing features such as drag-and-drop.
+        * **1.1.2.1.5** Users shall be able to use interactive editing features such as copy-and-paste.
+        * **1.1.2.1.6** Users shall be able to use interactive editing features such as undo/redo.
 
     * ### 1.1.2.2 Dashboard
 
@@ -36,9 +38,9 @@ _Please keep alphabetical order while editing._
         * **1.1.2.4.1** Users shall be able to export diagrams to JSON, .svg and .png format.
         * **1.1.2.4.2** The editor shall provide users with a mechanism for opening a file dialog and selecting a file location for saving or loading.
 
-    * ### 1.1.2.5 Path Optimization
+    * ### 1.1.2.5 Finding Solution
 
-        * **1.1.2.5.1** Users shall be able to optimize their goal models by clicking a button or menu option.
+        * **1.1.2.5.1** Users shall be able to find a solution to their goal models by clicking a button.
 
 
 ## 1.2 System Requirements
@@ -88,12 +90,13 @@ _Please keep alphabetical order while editing._
 
      * **1.2.2.4.1** The editor shall provide users with a mechanism for opening a file dialog and selecting a file location for saving or loading.
 
-* ### 1.2.2.5 Path Optimization 
+* ### 1.2.2.5 Finding Solution 
 
-     * **1.2.2.5.1** The editor shall use an external optimization tool, which is OptiMathSat, to perform the optimization.
-     * **1.2.2.5.2** The editor shall highlight the optimal path or paths in the goal model.
-     * **1.2.2.5.3** The editor shall provide users with a clear and concise explanation of the optimization process.
-     * **1.2.2.5.4** The editor shall allow users to customize the optimization criteria and constraints.
+     * **1.2.2.5.1** The editor shall use an external optimization tool, which is OptiMathSat, to find an optimal solution to the goal model provided by users.
+     * **1.2.2.5.2** The editor shall produce a solution, if any exists, after users click "optimize" button.
+     * **1.2.2.5.3** The editor shall point out the optimal solution in the goal model after optimization process ends. Nodes which are part of the solution will be highlighted as green and other nodes will be highlighted as red.
+     * **1.2.2.5.4** The editor shall provide users with error or success notifications after users click the "optimize" button.
+     * **1.2.2.5.5** The editor shall allow users to customize the optimization criteria and constraints.
 
 # 2. Non-Functional Requirements
 
