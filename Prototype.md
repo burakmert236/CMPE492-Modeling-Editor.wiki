@@ -9,7 +9,7 @@ Users can export their models by clicking file dropdown. Available file formats 
 
 Users can optimize their models clicking optimize button and select the appropriate property on dropdown menu on the top right corner. Optimized path is highlighted as green.
 
-<img width="743" alt="image" src="https://user-images.githubusercontent.com/74256913/226719940-94a6c85e-6ed3-4a85-9c73-78b7792a006e.png">
+<img width="878" alt="image" src="https://user-images.githubusercontent.com/74256913/226729225-64c467e2-8066-4edd-a7a6-5326e4c12ea2.png">
 
 
 
