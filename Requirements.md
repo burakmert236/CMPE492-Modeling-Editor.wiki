@@ -14,7 +14,7 @@ _Please keep alphabetical order while editing._
 
     * ### 1.1.2.1 Modeling Editor
 
-        * **1.1.2.1.1** Users shall create new goal nodes and links from toolbar at the left side of the screen.
+        * **1.1.2.1.1** Users shall create new goal nodes and links from the toolbar on the left side of the screen.
         * **1.1.2.1.2** Users shall use linking methods for connecting nodes, with the ability to define link attributes such as type and direction.
         * **1.1.2.1.3** Users shall use advanced layout options for positioning and arranging nodes and links, such as hierarchical and directional layouts.
         * **1.1.2.1.4** Users shall use interactive editing features such as drag-and-drop.
@@ -49,24 +49,25 @@ _Please keep alphabetical order while editing._
 
 * ### 1.2.2.1 Modeling Editor
 
-     * **1.2.2.1.1** The editor shall create nodes and different types of links suchs as "positive/negative cost contribution", "positive/negative value contribution", "refinement", "precedence" and "exclusion"; when users use toolbar with drag-and-drop manner.
-     * **1.2.2.1.2** The editor shall edit existing models, including modifying node and link properties when users change the attributes from dashboard of a node or link.
+     * **1.2.2.1.1** The editor shall create nodes and different types of links such as "positive/negative cost contribution", "positive/negative value contribution", "refinement", "precedence" and "exclusion"; when users use the toolbar with drag-and-drop manner.
+     * **1.2.2.1.2** The editor shall edit existing models, including adding the new attribute to the nodes and modifying node and link properties when users change the attributes from the dashboard of the node or link.
      * **1.2.2.1.3** The editor shall display the model with appropriate visual cues such as colors, shapes, and labels.
-     * **1.2.2.1.4** The editor shall integrate with optimization tools such as OptiMathSAT to find an optimal solution to the models, and display the results on the canvas.
-     * **1.2.2.1.5** The editor shall find the maximum-value or minimum-cost solution according to solutions criteria choosen by users.
-     * **1.2.2.1.6** The editor shall save current version of the user's model in the local storage of the browser for later use.
+     * **1.2.2.1.4** The editor shall integrate with optimization tools such as OptiMathSAT to find an optimal solution to the models and display the results on the canvas.
+     * **1.2.2.1.5** The editor shall find the maximum-value or minimum-cost solution according to the solutions criteria chosen by users.
+     * **1.2.2.1.6** The editor shall save the current version of the user's model in the local storage of the browser for later use.
      * **1.2.2.1.7** The goal node and link types shall be clearly labeled and distinguishable in the toolbar.
      * **1.2.2.1.8** Nodes shall be resizable and have a minimum and maximum size.
      * **1.2.2.1.9** Nodes shall have a default color and shape.
      * **1.2.2.1.10** Nodes shall have a label that can be edited by users.
      * **1.2.2.1.11** Links shall have a tooltip that displays the link type and associated attribute value (e.g., cost, value).
+     * **1.2.2.1.12** The editor shall add the attribute to the child node when the parent node has a new attribute.
 
 
 * ### 1.2.2.2 Dashboard
 
      * **1.2.2.2.1** The dashboard shall set the attributes of the goal node or link when users have selected.
      * **1.2.2.2.2** The dashboard shall allow users to cancel or save their changes and close the dashboard.
-     * **1.2.2.2.3** The dashboard shall have consistent layout across all node and link types.
+     * **1.2.2.2.3** The dashboard shall have a consistent layout across all node and link types.
 
 
 * ### 1.2.2.3 Canvas
@@ -74,8 +75,8 @@ _Please keep alphabetical order while editing._
      * **1.2.2.3.1** The canvas shall be resizable to accommodate larger or more complex goal models.
      * **1.2.2.3.2** The canvas shall support panning and zooming to allow users to navigate the model.
      * **1.2.2.3.3** The canvas shall provide visual feedback to users when nodes or links are being dragged or resized.
-     * **1.2.2.3.4** The canvas shall support multiple selection of nodes and links and allow users to move or delete them in batches.
-     * **1.2.2.3.5** For "positive value contribution", "negative value contribution", "positive cost contribution", "negative cost contribution", the attribute value shall be displayed as a number in the middle of the arrow that represents the link.
+     * **1.2.2.3.4** The canvas shall support multiple selections of nodes and links and allow users to move or delete them in batches.
+     * **1.2.2.3.5** For "positive value contribution", "negative value contribution", "positive cost contribution", and "negative cost contribution", the attribute value shall be displayed as a number in the middle of the arrow that represents the link.
      * **1.2.2.3.6** Collapsed nodes or groups shall be represented by a compact icon or symbol that indicates their type and status, such as a plus sign or a triangle.
      * **1.2.2.3.7** Collapsed nodes or groups shall retain their original position and connections in the diagram, and their icons or symbols shall be positioned appropriately.
      * **1.2.2.3.8** Collapsed nodes or groups shall be visually distinct from other nodes and links in the diagram, such as by using a different color or style.
@@ -87,8 +88,8 @@ _Please keep alphabetical order while editing._
 * ### 1.2.2.5 Finding Solution 
 
      * **1.2.2.5.1** The editor shall use an external optimization tool, which is OptiMathSat, to find an optimal solution to the goal model provided by users.
-     * **1.2.2.5.2** The editor shall produce a solution, if any exists, after users click "optimize" button.
-     * **1.2.2.5.3** The editor shall point out the optimal solution in the goal model after optimization process ends. Nodes which are part of the solution will be highlighted as green and other nodes will be highlighted as red.
+     * **1.2.2.5.2** The editor shall produce a solution if any exists after users click the "optimize" button.
+     * **1.2.2.5.3** The editor shall point out the optimal solution in the goal model after the optimization process ends. Nodes that are part of the solution will be highlighted as green and other nodes will be highlighted as red.
      * **1.2.2.5.4** The editor shall provide users with error or success notifications after users click the "optimize" button.
      * **1.2.2.5.5** The editor shall allow users to customize the optimization criteria and constraints.
 
@@ -102,4 +103,4 @@ _Please keep alphabetical order while editing._
 
 ## 2.2 Performance
 
-* **2.2.1** The tool shall be capable for high performance and scalability, with the ability to handle large and complex diagrams with ease.
+* **2.2.1** The tool shall be capable of high performance and scalability, with the ability to handle large and complex diagrams with ease.
