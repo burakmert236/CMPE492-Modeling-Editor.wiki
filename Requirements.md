@@ -107,15 +107,17 @@ _Please keep alphabetical order while editing._
 
 ## 2.3 Compatibility
 
-* **2.3.1** The system shall be able to import and export files in various formats such as
+* **2.3.1** The system shall be able to import and export files in various formats such as JSON, SVG, PNG and SMT.
+* **2.3.2** The system must be compatible with the latest versions of Google Chrome and Safari.
 
 ## 2.4 Maintainability
 
-* **2.4.1** The system should be designed with a modular approach, where each module can be developed and tested independently. This will allow for easier maintenance and updates in the future.
-* **2.4.2** The project should use a version control system, such as Git, to track changes to the code and allow for easy collaboration between developers. This will make it easier to roll back changes and track the history of the code.
-* **2.4.3** The project should have clear and comprehensive documentation that outlines the system architecture, design, and functionality.
+* **2.4.1** The system shall be designed with a modular approach, where each module can be developed and tested independently. This will allow for easier maintenance and updates in the future.
+* **2.4.2** The project shall use a version control system, such as Git, to track changes to the code and allow for easy collaboration between developers.
+* **2.4.3** The project shall have clear and comprehensive documentation that outlines the system architecture, design, and functionality.
 
 ## 2.5 Suitability
 
-* **2.5.1** The system shall provide all the necessary functionality that meets the user's requirements.
-* **2.5.2** The system shall be user-friendly and intuitive, with clear and concise instructions on how to use its features.
+* **2.5.1** The system shall be designed to meet the functional requirements specified by the users.
+* **2.5.2** The system shall be designed to provide a user-friendly and intuitive interface. 
+* **2.5.3** The system shall provide reliable and accurate results, without data inconsistencies.
