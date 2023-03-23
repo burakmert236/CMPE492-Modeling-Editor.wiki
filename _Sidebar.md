@@ -1,6 +1,7 @@
 ### 🏠 [Homepage](https://github.com/burakmert236/CMPE492-Modeling-Editor/wiki/)
 ### 📝 [Requirements](https://github.com/burakmert236/CMPE492-Modeling-Editor/wiki/Requirements)
 ### 🔧 [Prototype](https://github.com/burakmert236/CMPE492-Modeling-Editor/wiki/Prototype)
+### 📖 [Web Service Architecture](https://github.com/burakmert236/CMPE492-Modeling-Editor/wiki/Web-Service-Architecture)
 
 ### Meeting Notes
 
