@@ -1,6 +1,11 @@
 # Glossary
 
-_Please keep alphabetical order while editing._
+* **Attribute:** A characteristic or property of a node or link in the goal model.
+* **** 
+* **** 
+* **** 
+* **** 
+* **** 
 
 # 1. Functional Requirements
 
