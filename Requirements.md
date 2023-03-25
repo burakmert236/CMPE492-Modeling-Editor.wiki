@@ -81,13 +81,12 @@
 
 ## 2.1 Availability & Accessibility
 
-* **2.1.1** The system shall work across different platforms and devices, including different versions of desktop browsers.
-* **2.1.2** The system language shall be English.  
-* **2.1.3** The system shall support [UTF-8](https://en.wikipedia.org/wiki/UTF-8) character encoding.  
+* **2.1.1** The system language shall be English.  
+* **2.1.2** The system shall support [UTF-8](https://en.wikipedia.org/wiki/UTF-8) character encoding.  
 
 ## 2.2 Performance
 
-* **2.2.1** The tool shall be capable of high performance and scalability, with the ability to handle large and complex diagrams with ease.
+* **2.2.1** The tool shall handle a goal model with up to 500 goals with ease on a typical desktop computer with a modern web browser.
 
 ## 2.3 Compatibility
 
@@ -105,4 +104,3 @@
 
 * **2.5.1** The system shall be designed to meet the functional requirements specified by the users.
 * **2.5.2** The system shall be designed to provide a user-friendly and intuitive interface. 
-* **2.5.3** The system shall provide reliable and accurate results, without data inconsistencies.
