@@ -1,11 +1,29 @@
 # Glossary
 
 * **Attribute:** A characteristic or property of a node or link in the goal model.
-* **** 
-* **** 
-* **** 
-* **** 
-* **** 
+* **Canvas:** The area where users create and edit the goal model.
+* **Cost:** The amount of resources or effort required to achieve a goal.
+* **Dashboard:** The interface that allows users to view and modify the attributes of nodes and links.
+* **Drag-and-drop:** The method used to create and edit nodes and links by selecting and moving them with a mouse.
+* **Exclusion link:** A link that indicates that the two connected nodes cannot be achieved at the same time.
+* **Goal node:** The node that represents the overall goal of the model.
+* **Label:** The text displayed on a node or link to indicate its purpose or value.
+* **Link:** The connection between two nodes that represents a relationship or dependency.
+* **Model:** The visual representation of the goal model created by the editor.
+* **Node:**  A component of the goal model that represents a task, objective, or dependency.
+* **Optimization tool:** A software tool used to find an optimal solution to the goal model.
+* **Positive cost contribution link:** A link that indicates a positive relationship between the cost of achieving a goal and the value of the goal.
+* **Precedence link:** A link that indicates that one task or objective must be completed before another.
+* **Refinement link:** A link that indicates that one node is a more detailed version of another.
+* **Resizable:** The property of a node that allows it to be resized by users.
+* **Solution criteria:** The criteria used to determine the optimal solution to the goal model.
+* **Storage:**The location where the editor saves the current version of the user's model for later use.
+* **Tooltip:** The information displayed when users hover over a link.
+* **Value:** The benefit or outcome of achieving a goal.
+* **Visual cues:** The use of color, shape, and label to visually distinguish between nodes and links with different characteristics.
+* **Zooming:** The ability to change the scale of the goal model displayed on the canvas.
+
+
 
 # 1. Functional Requirements
 
